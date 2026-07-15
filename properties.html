@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Properties | Fieldstone &amp; Co.</title>
+<meta name="description" content="Browse current homes for sale and for rent with Fieldstone & Co.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header class="site-header sticky-top">
+  <nav class="navbar navbar-expand-lg py-3">
+    <div class="container">
+      <a href="index.html" class="brand navbar-brand"><span class="brand-mark">FS</span> Fieldstone &amp; Co.</a>
+      <button class="navbar-toggler border-ink" type="button" data-bs-toggle="collapse" data-bs-target="#siteNav" aria-controls="siteNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="siteNav">
+        <ul class="navbar-nav nav-links mx-lg-auto my-3 my-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="agents.html">Agents</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+        <a href="contact.html" class="btn btn-primary">Book a Consult</a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<section class="page-head py-5">
+  <div class="container">
+    <span class="eyebrow">Inventory &#8226; Updated Weekly</span>
+    <h1>Every home currently on our books.</h1>
+    <p>Filter by status, or open a listing for the full spec sheet. Nothing here is a placeholder photo — we walked each of these ourselves.</p>
+  </div>
+</section>
+
+<section class="py-5 py-lg-6">
+  <div class="container">
+
+    <div class="filter-bar d-flex flex-wrap gap-2 mb-5" role="group" aria-label="Filter properties by status">
+      <button class="filter-btn btn active" data-filter="all">All</button>
+      <button class="filter-btn btn" data-filter="sale">For Sale</button>
+      <button class="filter-btn btn" data-filter="rent">For Rent</button>
+      <button class="filter-btn btn" data-filter="sold">Sold</button>
+    </div>
+
+    <div class="row g-4">
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="sale">
+          <div class="property-media">
+            <span class="property-status">For Sale</span>
+            <img src="images/FEATURED img-1.avif" alt="Modern two-storey house with large windows">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-1042</span>
+            <h3 class="h5">118 Harbor Ridge Lane</h3>
+            <p class="property-location">Cedar Hollow</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$685,000</span><span>4 bd</span><span>3 ba</span><span>2,450 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="sale">
+          <div class="property-media">
+            <span class="property-status">For Sale</span>
+            <img src="images/Fratured img-2.avif" alt="Contemporary brick townhouse">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-1088</span>
+            <h3 class="h5">44 Founders Court</h3>
+            <p class="property-location">Millbrook</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$412,500</span><span>3 bd</span><span>2 ba</span><span>1,680 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="rent">
+          <div class="property-media">
+            <span class="property-status rent">For Rent</span>
+            <img src="images/Fratured img-3.avif" alt="Bright single-storey ranch home">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-1103</span>
+            <h3 class="h5">9 Orchard Row</h3>
+            <p class="property-location">Pinecrest</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$2,650 / mo</span><span>2 bd</span><span>2 ba</span><span>1,120 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="sale">
+          <div class="property-media">
+            <span class="property-status">For Sale</span>
+            <img src="images/Fratured img-4.avif" alt="Craftsman-style house with covered porch">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-1117</span>
+            <h3 class="h5">276 Willow Bend Drive</h3>
+            <p class="property-location">Cedar Hollow</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$549,900</span><span>3 bd</span><span>2.5 ba</span><span>1,940 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="rent">
+          <div class="property-media">
+            <span class="property-status rent">For Rent</span>
+            <img src="images/Fratured img-5.avif" alt="Small modern cottage with garden">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-1129</span>
+            <h3 class="h5">3 Meadowlark Path</h3>
+            <p class="property-location">Millbrook</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$1,890 / mo</span><span>1 bd</span><span>1 ba</span><span>760 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="sold">
+          <div class="property-media">
+            <span class="property-status sold">Sold</span>
+            <img src="images/Fratured img-6.avif" alt="Colonial-style home with tall trees">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-0991</span>
+            <h3 class="h5">61 Stonebridge Way</h3>
+            <p class="property-location">Pinecrest</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$598,000</span><span>4 bd</span><span>3 ba</span><span>2,210 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="sale">
+          <div class="property-media">
+            <span class="property-status">For Sale</span>
+            <img src="images/Fratured img-7.avif" alt="Waterfront cabin-style home">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-1136</span>
+            <h3 class="h5">18 Lakeshore Terrace</h3>
+            <p class="property-location">Cedar Hollow</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$742,000</span><span>3 bd</span><span>2 ba</span><span>2,020 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="col-md-6 col-lg-4 property-col">
+        <article class="property-card card h-100" data-status="sold">
+          <div class="property-media">
+            <span class="property-status sold">Sold</span>
+            <img src="images/Fratured img-8.avif" alt="Suburban split-level house">
+          </div>
+          <div class="card-body property-body d-flex flex-column">
+            <span class="property-tag">MLS #FS-0954</span>
+            <h3 class="h5">140 Ashgrove Circle</h3>
+            <p class="property-location">Millbrook</p>
+            <div class="property-stats d-flex flex-wrap gap-3">
+              <span class="price">$465,000</span><span>3 bd</span><span>2 ba</span><span>1,760 sqft</span>
+            </div>
+            <a href="#" class="btn btn-outline mt-auto align-self-start">View Listing</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="site-footer pt-5 pb-4 mt-4">
+  <div class="container">
+    <div class="footer-grid row gy-4 pb-4">
+      <div class="footer-brand col-lg-5">
+        <a href="index.html" class="brand"><span class="brand-mark">FS</span> Fieldstone &amp; Co.</a>
+      </div>
+      <div class="footer-col col-6 col-lg-2">
+        <h4 class="mb-3">Site</h4>
+        <ul class="list-unstyled">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="agents.html">Agents</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col col-6 col-lg-2">
+        <h4 class="mb-3">Office</h4>
+        <ul class="list-unstyled">
+          <li>212 Timber St, Cedar Hollow</li>
+          <li>Mon&ndash;Sat, 9am&ndash;6pm</li>
+        </ul>
+      </div>
+      <div class="footer-col col-6 col-lg-3">
+        <h4 class="mb-3">Contact</h4>
+        <ul class="list-unstyled">
+          <li><a href="tel:+8801234567895">(880) 1234567895</a></li>
+          <li><a href="mailto:hello@fieldstoneandco.example">info@fieldstone.example</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom d-flex flex-wrap justify-content-between gap-2 pt-3">
+      <span>&copy; 2026 Fieldstone &amp; Co. All rights reserved.</span>
+      <span data-current-date></span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
